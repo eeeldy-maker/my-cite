@@ -1,0 +1,6 @@
+{
+  "name": "Poster Archive",
+  "description": "An interactive, contemporary exhibition-style online poster archive featuring fluid visual storytelling, smooth layout transitions, and detail views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
